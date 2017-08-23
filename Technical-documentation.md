@@ -31,20 +31,20 @@ Third party API:
 
 Web-app features:
 User-
-•	Search for a place in a particular location(Autocomplete option for places)
-•	Like, review and order from places
-•	Follow users based on their reviews
-•	View all self activity like reviews, followers, following and favorite places
-•	Login using Facebook or Google or register with FoodLover
-•	Update credentials
+* Search for a place in a particular location(Autocomplete option for places)
+* Like, review and order from places
+* Follow users based on their reviews
+* View all self activity like reviews, followers, following and favorite places
+* Login using Facebook or Google or register with FoodLover
+* Update credentials
 
 Admin-
-•	View all users, their favorite restaurants and Reviews
-•	Delete a user or their users in case of some scam activity
-•	Has all functionalilities of a normal user
+* View all users, their favorite restaurants and Reviews
+* Delete a user or their users in case of some scam activity
+* Has all functionalilities of a normal user
 
 Manager-
-•	View all orders and delete an order if unable to process
-•	Has all functionalilities of a normal user
+* View all orders and delete an order if unable to process
+* Has all functionalilities of a normal user
 
 
