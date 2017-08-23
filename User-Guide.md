@@ -28,6 +28,7 @@ There are 4 types of users in the system:
 * An admin cannot delete himself nor can he delete other admin users if there are more than 1 admin users. 
 
 User guide (Demo video link https://www.youtube.com/watch?v=NunqKkBqbjA&feature=youtu.be)
+
 Normal user-
 * In the home page, search is default to Place: ‘Best places’ & Location: ‘Seattle’. But a user can enter search text in textbox and location in city and look up desired places. The city textbox provides Autocomplete feature for city 
 * The search result page contains a brief summary of places including address, place type, rating out of 10, contact number and an option to look up that place on Google Maps. The search result page also displays a picture of the place
